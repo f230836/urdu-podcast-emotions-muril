@@ -1,0 +1,26 @@
+{
+  "encoder_hf": "google/muril-base-cased",
+  "prefix": "",
+  "max_len": 512,
+  "pooling": "mean",
+  "kind": "mlp",
+  "hidden": 256,
+  "in_dim": 768,
+  "classes": [
+    "neutral",
+    "sad",
+    "happy",
+    "anger",
+    "fear",
+    "disgust",
+    "surprise",
+    "contempt",
+    "sarcastic",
+    "excited",
+    "sympathetic",
+    "hopeful"
+  ],
+  "bin_min": 5,
+  "test_macro_f1_12": 0.16255158725749363,
+  "test_uar_12": 0.20407219715876723
+}
